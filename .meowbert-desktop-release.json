@@ -1,8 +1,8 @@
 {
-  "tag": "desktop-v2026.12.6",
-  "version": "2026.12.6",
+  "tag": "desktop-v2026.12.7",
+  "version": "2026.12.7",
   "sourceRepository": "XInTheDark/meowbert-ai-agent",
-  "sourceSha": "cbd88bbefae7fd39b7e13f2d0fac41f03d1fcef5",
-  "sourceRef": "desktop-v2026.12.6",
-  "publishedAt": "2026-12-19T07:13:02.383Z"
+  "sourceSha": "3bb75e5d7eeb0be70e80620a4da8e61f96979b92",
+  "sourceRef": "desktop-v2026.12.7",
+  "publishedAt": "2026-12-19T10:26:51.981Z"
 }
